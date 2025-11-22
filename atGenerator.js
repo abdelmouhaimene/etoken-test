@@ -25,10 +25,6 @@ const generateAtPdf = async () => {
     doc.fontSize(12)
         .text("DIRECTION DES RESSOUCES HUMAINS", 20)
         .text(`HMD le ${new Intl.DateTimeFormat('en-GB').format(currentDate)}`)
-        .moveDown()
-        .text(`Mat:077777}`)
-        .moveDown();
-
     const borderedText = "ATTESTATION DE TRAVAIL";
     const textWidth = doc.widthOfString(borderedText);
     const textHeight = doc.heightOfString(borderedText);
